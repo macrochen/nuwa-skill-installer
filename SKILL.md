@@ -19,7 +19,7 @@ nuwa-skill 仓库（https://github.com/alchaincyf/nuwa-skill）的 `examples/` �
 ### Step 1: 更新 nuwa-skill 仓库
 
 ```bash
-cd /Users/shi/.agents/skills/nuwa-skill && git pull
+cd <skills-root>/nuwa-skill && git pull
 ```
 
 ### Step 2: 扫描远程 vs 本地差异
